@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://place2pay.com/sitemap.xml

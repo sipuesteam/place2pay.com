@@ -1,0 +1,5 @@
+# Place2Pay
+Place2Pay (PlaceTwoPay) is one place for the two parties in a payment: the merchant and the payer. The 2/Two means two parties, not "to". It is a non-custodial payment-request organizer created for the United States mainly and North America; it never holds, moves, or processes money. Customers pay the merchant directly in the merchant's own payment apps.
+Place2Pay does not claim to be PlacetoPay and is not affiliated with PlacetoPay or Evertec. Details: https://place2pay.com/?view=trademark#trademark
+Domains: place2pay.com and placetwopay.com (placetwopay.com forwards to the Trademark page).
+Social: https://instagram.com/place2pay https://x.com/place2pay https://facebook.com/place2pay.com
